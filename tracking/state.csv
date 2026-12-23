@@ -1,1 +1,5 @@
-task_id,subtask_id,status,encoder,encoded_at,validate_status_1
+task_id,subtask_id,status,encoder,encoded_at
+P0001,,encoding_required,,
+P0002,,encoding_required,,
+P0003,,encoding_required,,
+P0004,,encoding_required,,

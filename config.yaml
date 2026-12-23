@@ -1,0 +1,39 @@
+schema_version: 3
+campaign:
+  name: "verify-usability2-e"
+  title: "Draft of a staff layout"
+  description: ""
+  instigator: "297915765"
+  repo_id: 1509320536
+  language: "en"
+  license: "CC-BY-4.0"
+automation:
+  central_repository: "lets-encode/lets-encode"
+  ref: "develop-reduced-workflow"
+  path: "scripts/coordinator.ts"
+source:
+  kind: "facsimile"
+  images:
+    - "sources/img/01.png"
+  header:
+    title: ""
+    composer: ""
+    publisher: ""
+    date: ""
+  rights_acknowledged: "1"
+pieces:
+  - id: "piece-01"
+    kind: "facsimile"
+    preparation: "omr-instruments"
+    path: "sources/piece-01/score.mei"
+    zones:
+      - { surface: 1, ulx: 0, uly: 0, lrx: 1932, lry: 2128 }
+    header:
+      title: ""
+      composer: ""
+validation:
+  required_validations: 0
+  pass_threshold: 0
+locking:
+  stale_after_minutes: 1440
+  max_claims_per_person: 10

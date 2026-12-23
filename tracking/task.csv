@@ -1,1 +1,5 @@
 task_id,subtask_id,fragment,locator,allowlist,blocklist,depends_on
+P0001,,sources/piece-01/score.mei,measure-zones,,,
+P0002,,sources/piece-01/score.mei,segmentation,,,P0001
+P0003,,sources/piece-01/score.mei,staff-layout,,,P0002
+P0004,,sources/piece-01/score.mei,staff-naming,,,P0003
