@@ -44,6 +44,16 @@
       <facsimile xml:id="facsimile-1">
          <surface xml:id="surface-1" n="1" ulx="0" uly="0" lrx="1932" lry="2128">
             <graphic xml:id="graphic-1" target="../img/01.png" width="1932" height="2128"/>
+            <zone xml:id="zone-1-1" type="measure" n="1" ulx="288" uly="143" lrx="924" lry="715"/>
+            <zone xml:id="zone-1-2" type="measure" n="2" ulx="866" uly="143" lrx="1379" lry="715"/>
+            <zone xml:id="zone-1-3" type="measure" n="3" ulx="1320" uly="143" lrx="1833" lry="715"/>
+            <zone xml:id="zone-1-4" type="measure" n="4" ulx="99" uly="778" lrx="640" lry="1350"/>
+            <zone xml:id="zone-1-5" type="measure" n="5" ulx="581" uly="778" lrx="1039" lry="1349"/>
+            <zone xml:id="zone-1-6" type="measure" n="6" ulx="979" uly="778" lrx="1436" lry="1349"/>
+            <zone xml:id="zone-1-7" type="measure" n="7" ulx="1377" uly="778" lrx="1833" lry="1350"/>
+            <zone xml:id="zone-1-8" type="measure" n="8" ulx="99" uly="1413" lrx="489" lry="1984"/>
+            <zone xml:id="zone-1-9" type="measure" n="9" ulx="431" uly="1413" lrx="736" lry="1984"/>
+            <zone xml:id="zone-1-10" type="measure" n="10" ulx="676" uly="1412" lrx="986" lry="1985"/>
          </surface>
       </facsimile>
       <body xml:id="body-1">
@@ -54,7 +64,61 @@
                      <staffDef xml:id="staffDef-1" n="1" lines="5" clef.shape="G" clef.line="2" meter.count="4" meter.unit="4"/>
                   </staffGrp>
                </scoreDef>
-               <section xml:id="section-1"></section>
+               <section xml:id="section-1">
+                  <pb xml:id="pb-1" n="1" facs="#surface-1"/>
+                  <measure xml:id="measure-1" n="1" facs="#zone-1-1">
+                     <staff xml:id="staff-1" n="1">
+                        <layer xml:id="layer-1" n="1"/>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-2" n="2" facs="#zone-1-2">
+                     <staff xml:id="staff-2" n="1">
+                        <layer xml:id="layer-2" n="1"/>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-3" n="3" facs="#zone-1-3">
+                     <staff xml:id="staff-3" n="1">
+                        <layer xml:id="layer-3" n="1"/>
+                     </staff>
+                  </measure>
+                  <sb xml:id="sb-1-4" n="1"/>
+                  <measure xml:id="measure-4" n="4" facs="#zone-1-4">
+                     <staff xml:id="staff-4" n="1">
+                        <layer xml:id="layer-4" n="1"/>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-5" n="5" facs="#zone-1-5">
+                     <staff xml:id="staff-5" n="1">
+                        <layer xml:id="layer-5" n="1"/>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-6" n="6" facs="#zone-1-6">
+                     <staff xml:id="staff-6" n="1">
+                        <layer xml:id="layer-6" n="1"/>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-7" n="7" facs="#zone-1-7">
+                     <staff xml:id="staff-7" n="1">
+                        <layer xml:id="layer-7" n="1"/>
+                     </staff>
+                  </measure>
+                  <sb xml:id="sb-1-8" n="2"/>
+                  <measure xml:id="measure-8" n="8" facs="#zone-1-8">
+                     <staff xml:id="staff-8" n="1">
+                        <layer xml:id="layer-8" n="1"/>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-9" n="9" facs="#zone-1-9">
+                     <staff xml:id="staff-9" n="1">
+                        <layer xml:id="layer-9" n="1"/>
+                     </staff>
+                  </measure>
+                  <measure xml:id="measure-10" n="10" facs="#zone-1-10">
+                     <staff xml:id="staff-10" n="1">
+                        <layer xml:id="layer-10" n="1"/>
+                     </staff>
+                  </measure>
+               </section>
             </score>
          </mdiv>
       </body>
