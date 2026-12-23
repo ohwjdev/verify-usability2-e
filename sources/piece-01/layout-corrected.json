@@ -1,0 +1,77 @@
+{
+	"note": "Corrected layout boxes, in the page image's pixel space. The measure zones in score.mei are the measure boxes grown by a margin.",
+	"layoutModel": {
+		"name": "dvorak-ola",
+		"version": "2.0-2025-03-09"
+	},
+	"detected": "2026-12-23",
+	"pages": [
+		{
+			"image": "../img/01.png",
+			"measures": [
+				{
+					"ulx": 317,
+					"uly": 172,
+					"lrx": 895,
+					"lry": 686
+				},
+				{
+					"ulx": 895,
+					"uly": 172,
+					"lrx": 1350,
+					"lry": 686
+				},
+				{
+					"ulx": 1349,
+					"uly": 172,
+					"lrx": 1804,
+					"lry": 686
+				},
+				{
+					"ulx": 128,
+					"uly": 807,
+					"lrx": 611,
+					"lry": 1321
+				},
+				{
+					"ulx": 610,
+					"uly": 807,
+					"lrx": 1010,
+					"lry": 1320
+				},
+				{
+					"ulx": 1008,
+					"uly": 807,
+					"lrx": 1407,
+					"lry": 1320
+				},
+				{
+					"ulx": 1406,
+					"uly": 807,
+					"lrx": 1804,
+					"lry": 1321
+				},
+				{
+					"ulx": 128,
+					"uly": 1442,
+					"lrx": 460,
+					"lry": 1955
+				},
+				{
+					"ulx": 460,
+					"uly": 1442,
+					"lrx": 707,
+					"lry": 1955
+				},
+				{
+					"ulx": 705,
+					"uly": 1441,
+					"lrx": 957,
+					"lry": 1956
+				}
+			],
+			"staves": [],
+			"grandstaves": []
+		}
+	]
+}
