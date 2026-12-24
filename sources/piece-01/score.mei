@@ -57,6 +57,14 @@
                <p>Set the segmentation (P0002)</p>
             </changeDesc>
          </change>
+         <change n="4" isodate="2026-12-24">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Correct the staff layout (P0003)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
