@@ -81,6 +81,14 @@
                <p>Set the repeats and endings (P0005)</p>
             </changeDesc>
          </change>
+         <change n="7" isodate="2026-12-24">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Set the score definition (P0006)</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
