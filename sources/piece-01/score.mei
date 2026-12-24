@@ -23,6 +23,17 @@
             <application version="1" xml:id="lets-encode">
                <name xml:id="name-1">Let's Encode!</name>
             </application>
+            <application xml:id="app-musibot-dvorak-ola-2-0-2025-03-09" isodate="2026-12-23">
+               <name>Musibot dvorak-ola 2.0-2025-03-09</name>
+               <p>Layout detection by the model dvorak-ola 2.0-2025-03-09.</p>
+            </application>
+            <application xml:id="app-musibot-mzk-staff-2" isodate="2026-12-24">
+               <name>Musibot mzk-staff 2</name>
+               <p>Staff transcription by the pipeline mzk-staff 2 with the model musvit-e2e 2026-11-12-130358-e219.</p>
+            </application>
+            <application xml:id="app-mei-friend">
+               <name>mei-friend</name>
+            </application>
          </appInfo>
       </encodingDesc>
       <manifestationList xml:id="manifestationList-1">
@@ -89,6 +100,14 @@
                <p>Set the score definition (P0006)</p>
             </changeDesc>
          </change>
+         <change n="8" isodate="2026-12-24">
+            <respStmt>
+               <persName auth="GitHub" codedval="297915765">ohwjdev</persName>
+            </respStmt>
+            <changeDesc>
+               <p>Encoding of T0001 accepted.</p>
+            </changeDesc>
+         </change>
       </revisionDesc>
    </meiHead>
    <music xml:id="music-1">
@@ -137,149 +156,324 @@
                <section xml:id="section-1">
                   <pb xml:id="pb-1" n="1" facs="#surface-1"/>
                   <measure xml:id="measure-1" n="1" facs="#zone-1-1">
-                     <staff xml:id="measure-1-staff-1" n="1">
-                        <layer xml:id="measure-1-layer-1" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-1" n="1">
+                        <layer xml:id="d1w4jq32" n="1">
+                           <note xml:id="e1yrbcs" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                           <note xml:id="g1run48u" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="h1ma9yis" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="ibd8jli" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-1-staff-2" n="2">
-                        <layer xml:id="measure-1-layer-2" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-2" n="2">
+                        <layer xml:id="o1hi096m" n="2">
+                           <note xml:id="p1srg4ve" dur="4" oct="5" pname="d" stem.dir="down" />
+                           <note xml:id="q75pt5h" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                           <note xml:id="syhuipn" dur="4" oct="5" pname="d" stem.dir="down" />
+                           <note xml:id="t1ed308a" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-1-staff-3" n="3">
-                        <layer xml:id="measure-1-layer-3" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-3" n="3">
+                        <layer xml:id="t1fv8wu3" n="1">
+                           <note xml:id="u1ptiqsm" dur="4" oct="3" pname="g" stem.dir="up" />
+                           <note xml:id="vk0o80x" dur="4" oct="4" pname="c" stem.dir="down" />
+                           <note xml:id="w1fsuk3t" dur="4" oct="3" pname="g" stem.dir="up" />
+                           <note xml:id="xjgba6i" dur="4" oct="3" pname="g" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-1-staff-4" n="4">
-                        <layer xml:id="measure-1-layer-4" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-4" n="4">
+                        <layer xml:id="w1t92t0m" n="1">
+                           <note xml:id="x1wpeqvx" dur="4" oct="3" pname="f" stem.dir="down" />
+                           <note xml:id="ypxlgnn" dur="4" oct="3" pname="g" stem.dir="down" />
+                           <note xml:id="z12i8rj8" dur="2" oct="3" pname="f" stem.dir="down" />
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-2" n="2" facs="#zone-1-2">
-                     <staff xml:id="measure-2-staff-1" n="1">
-                        <layer xml:id="measure-2-layer-1" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-5" n="1">
+                        <layer xml:id="u15q06lp" n="1">
+                           <note xml:id="v1utb2hh" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="wp5btbx" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="xqjvyog" dur="2" oct="4" pname="g" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-2-staff-2" n="2">
-                        <layer xml:id="measure-2-layer-2" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-6" n="2">
+                        <layer xml:id="f17fdoxy" n="2">
+                           <note xml:id="g1ope3iz" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="h1bke9v" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="iskgbz4" dur="2" oct="5" pname="c" stem.dir="down" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-2-staff-3" n="3">
-                        <layer xml:id="measure-2-layer-3" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-7" n="3">
+                        <layer xml:id="i1p7viau" n="1">
+                           <note xml:id="jg5hcg4" dur="4" oct="3" pname="e" stem.dir="up" />
+                           <note xml:id="k9rxzvi" dur="4" oct="3" pname="d" stem.dir="up" />
+                           <note xml:id="lfaxbse" dur="4" oct="3" pname="e" stem.dir="up" />
+                           <note xml:id="makehdo" dur="4" oct="3" pname="d" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-2-staff-4" n="4">
-                        <layer xml:id="measure-2-layer-4" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-8" n="4">
+                        <layer xml:id="k2i0dwi" n="1">
+                           <note xml:id="lmg6zxr" dur="2" oct="3" pname="d" stem.dir="down" />
+                           <note xml:id="mjwpx00" dur="4" oct="2" pname="b" stem.dir="up" accid.ges="f" />
+                           <note xml:id="ozkvmat" dur="4" oct="3" pname="c" stem.dir="up" />
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-3" n="3" facs="#zone-1-3">
-                     <staff xml:id="measure-3-staff-1" n="1">
-                        <layer xml:id="measure-3-layer-1" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-9" n="1">
+                        <layer xml:id="i1rza8kx" n="1">
+                           <note xml:id="j1gtxk1u" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                           <note xml:id="l161kkh1" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="m1bsk9sl" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                           <note xml:id="ollk2cd" dur="4" oct="4" pname="a" stem.dir="up"/>
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-3-staff-2" n="2">
-                        <layer xml:id="measure-3-layer-2" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-10" n="2">
+                        <layer xml:id="tl6ay39" n="2">
+                           <note xml:id="uk32hyg" dur="2" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="vyes8yq" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="wajnyf2" dur="4" oct="4" pname="g" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-3-staff-3" n="3">
-                        <layer xml:id="measure-3-layer-3" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-11" n="3">
+                        <layer xml:id="x1abmtjy" n="1">
+                           <note xml:id="ycvv6x6" dur="2" oct="3" pname="d" stem.dir="up" />
+                           <note xml:id="z19y994f" dur="4" oct="3" pname="d" stem.dir="up" />
+                           <note xml:id="a1k8lfzz" dur="4" oct="2" pname="a" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-3-staff-4" n="4">
-                        <layer xml:id="measure-3-layer-4" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-12" n="4">
+                        <layer xml:id="zddcp0w" n="1">
+                           <note xml:id="a1cllplu" dur="2" oct="3" pname="e" stem.dir="down" />
+                           <note xml:id="b2d08aa" dur="4" oct="3" pname="f" stem.dir="down" />
+                           <note xml:id="cz37gnk" dur="4" oct="3" pname="e" stem.dir="down" />
+                        </layer>
                      </staff>
                   </measure>
                   <sb xml:id="sb-1-4" n="1"/>
                   <measure xml:id="measure-4" n="4" left="rptstart" facs="#zone-1-4">
-                     <staff xml:id="measure-4-staff-1" n="1">
-                        <layer xml:id="measure-4-layer-1" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-13" n="1">
+                        <layer xml:id="a1hcvilm" n="1">
+                           <note xml:id="b143f3o5" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                           <note xml:id="d1ffuwi3" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="ecq9m8s" dur="2" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-4-staff-2" n="2">
-                        <layer xml:id="measure-4-layer-2" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-14" n="2">
+                        <layer xml:id="h192coup" n="2">
+                           <note xml:id="ix7i8iq" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="jgfoi76" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="ko5yp0x" dur="2" oct="4" pname="f" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-4-staff-3" n="3">
-                        <layer xml:id="measure-4-layer-3" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-15" n="3">
+                        <layer xml:id="l12g86tf" n="1">
+                           <note xml:id="mfntj5u" dur="4" oct="4" pname="c" stem.dir="up" />
+                           <note xml:id="nsg3uq1" dur="4" oct="3" pname="g" stem.dir="up" />
+                           <note xml:id="obkltsl" dur="2" oct="3" pname="f" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-4-staff-4" n="4">
-                        <layer xml:id="measure-4-layer-4" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-16" n="4">
+                        <layer xml:id="n1cuo8ec" n="1">
+                           <note xml:id="obna5dm" dur="2" oct="3" pname="c" stem.dir="up" />
+                           <note xml:id="p6zn8hu" dur="4" oct="2" pname="b" stem.dir="up" accid.ges="f" />
+                           <note xml:id="r1lfmq51" dur="4" oct="3" pname="d" stem.dir="down" />
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-5" n="5" facs="#zone-1-5">
-                     <staff xml:id="measure-5-staff-1" n="1">
-                        <layer xml:id="measure-5-layer-1" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-17" n="1">
+                        <layer xml:id="qr8xxg5" n="1">
+                           <note xml:id="r1bm5fc5" dur="2" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="s1oq3tfm" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                           <note xml:id="u82jz74" dur="4" oct="5" pname="d" stem.dir="down" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-5-staff-2" n="2">
-                        <layer xml:id="measure-5-layer-2" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-18" n="2">
+                        <layer xml:id="vfafnha" n="2">
+                           <note xml:id="w1kecsqp" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="x1pqbjxf" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="y19z34cl" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="zop9zv3" dur="4" oct="4" pname="g" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-5-staff-3" n="3">
-                        <layer xml:id="measure-5-layer-3" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-19" n="3">
+                        <layer xml:id="ziurt3a" n="1">
+                           <note xml:id="antpk8r" dur="4" oct="3" pname="f" stem.dir="up" />
+                           <note xml:id="b18at6f8" dur="4" oct="3" pname="e" stem.dir="up" />
+                           <note xml:id="czjtfdm" dur="4" oct="3" pname="d" stem.dir="up" />
+                           <note xml:id="d15egt52" dur="4" oct="3" pname="d" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-5-staff-4" n="4">
-                        <layer xml:id="measure-5-layer-4" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-20" n="4">
+                        <layer xml:id="cc1x041" n="1">
+                           <note xml:id="d6f7duj" dur="4" oct="3" pname="c" stem.dir="up" />
+                           <note xml:id="eq0yidw" dur="4" oct="2" pname="a" stem.dir="up" />
+                           <note xml:id="f1c5r0b2" dur="2" oct="2" pname="b" stem.dir="up" accid.ges="f" />
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-6" n="6" facs="#zone-1-6">
-                     <staff xml:id="measure-6-staff-1" n="1">
-                        <layer xml:id="measure-6-layer-1" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-21" n="1">
+                        <layer xml:id="ffzakws" n="1">
+                           <note xml:id="g1tlub7c" dur="2" oct="5" pname="c" stem.dir="down" />
+                           <note xml:id="h5k6gu" dur="4" oct="5" pname="d" stem.dir="down" />
+                           <note xml:id="ia2hth" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-6-staff-2" n="2">
-                        <layer xml:id="measure-6-layer-2" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-22" n="2">
+                        <layer xml:id="kgxqvc4" n="2">
+                           <note xml:id="limb1v0" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="m1xx6je8" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="n1ewd7zr" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="o13xl5qa" dur="4" oct="4" pname="f" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-6-staff-3" n="3">
-                        <layer xml:id="measure-6-layer-3" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-23" n="3">
+                        <layer xml:id="oq8n0e8" n="1">
+                           <note xml:id="ps2ki0f" dur="4" oct="3" pname="e" stem.dir="up" />
+                           <note xml:id="qbyuhs" dur="4" oct="3" pname="g" stem.dir="up" />
+                           <note xml:id="rvohlxq" dur="2" oct="3" pname="f" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-6-staff-4" n="4">
-                        <layer xml:id="measure-6-layer-4" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-24" n="4">
+                        <layer xml:id="r1but73x" n="1">
+                           <note xml:id="s1bjy82w" dur="2" oct="3" pname="c" stem.dir="up" />
+                           <note xml:id="tl21g7n" dur="4" oct="3" pname="d" stem.dir="down" />
+                           <note xml:id="u1eujodx" dur="4" oct="3" pname="c" stem.dir="up" />
+                        </layer>
                      </staff>
                   </measure>
                   <ending xml:id="section-1-ending-1" n="1" label="1.">
                      <measure xml:id="measure-7" n="7" right="rptend" facs="#zone-1-7">
-                        <staff xml:id="measure-7-staff-1" n="1">
-                           <layer xml:id="measure-7-layer-1" n="1"/>
+                        <staff xml:id="mdiv-1-p1-staff-25" n="1">
+                           <layer xml:id="u1hrpx32" n="1">
+                              <note xml:id="v34e0qa" dur="4" oct="4" pname="a" stem.dir="up" />
+                              <note xml:id="w15p4tnh" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                              <note xml:id="y11s14th" dur="2" oct="5" pname="c" stem.dir="down" />
+                           </layer>
                         </staff>
-                        <staff xml:id="measure-7-staff-2" n="2">
-                           <layer xml:id="measure-7-layer-2" n="1"/>
+                        <staff xml:id="mdiv-1-p1-staff-26" n="2">
+                           <layer xml:id="z1nrmjye" n="2">
+                              <note xml:id="a1m2n8jp" dur="4" oct="4" pname="f" stem.dir="up" />
+                              <note xml:id="b1d8y1zz" dur="4" oct="4" pname="f" stem.dir="up" />
+                              <note xml:id="csogxuj" dur="2" oct="4" pname="g" stem.dir="up" />
+                           </layer>
                         </staff>
-                        <staff xml:id="measure-7-staff-3" n="3">
-                           <layer xml:id="measure-7-layer-3" n="1"/>
+                        <staff xml:id="mdiv-1-p1-staff-27" n="3">
+                           <layer xml:id="c16fi21b" n="1">
+                              <note xml:id="d1sggq5s" dur="2" oct="3" pname="e" stem.dir="up" />
+                              <note xml:id="e19t5ye6" dur="4" oct="3" pname="e" stem.dir="down" />
+                              <note xml:id="ffh8v2f" dur="4" oct="3" pname="a" stem.dir="down" />
+                           </layer>
                         </staff>
-                        <staff xml:id="measure-7-staff-4" n="4">
-                           <layer xml:id="measure-7-layer-4" n="1"/>
+                        <staff xml:id="mdiv-1-p1-staff-28" n="4">
+                           <layer xml:id="f185025b" n="1">
+                              <note xml:id="gg8guif" dur="4" oct="3" pname="d" stem.dir="down" />
+                              <note xml:id="h1k3lzwi" dur="4" oct="3" pname="c" stem.dir="up" />
+                              <note xml:id="i18rcric" dur="4" oct="3" pname="d" stem.dir="down" />
+                              <note xml:id="j26zn5e" dur="4" oct="3" pname="f" stem.dir="down" />
+                           </layer>
                         </staff>
                      </measure>
                   </ending>
                   <sb xml:id="sb-1-8" n="2"/>
                   <ending xml:id="section-1-ending-2" n="2" label="2.">
                      <measure xml:id="measure-8" n="8" facs="#zone-1-8">
-                        <staff xml:id="measure-8-staff-1" n="1">
-                           <layer xml:id="measure-8-layer-1" n="1"/>
+                        <staff xml:id="mdiv-1-p1-staff-29" n="1">
+                           <layer xml:id="k1mdrzz4" n="1">
+                              <note xml:id="l1ulk4em" dur="2" oct="5" pname="e" stem.dir="down" />
+                              <note xml:id="mxkogv2" dur="4" oct="5" pname="d" stem.dir="down" />
+                              <note xml:id="n16hkk06" dur="4" oct="5" pname="c" stem.dir="down" />
+                           </layer>
                         </staff>
-                        <staff xml:id="measure-8-staff-2" n="2">
-                           <layer xml:id="measure-8-layer-2" n="1"/>
+                        <staff xml:id="mdiv-1-p1-staff-30" n="2">
+                           <layer xml:id="nfw7huh" n="2">
+                              <note xml:id="o1q7urrv" dur="4" oct="4" pname="f" stem.dir="up" />
+                              <note xml:id="p1lxcfea" dur="4" oct="4" pname="f" stem.dir="up" />
+                              <note xml:id="q105emu2" dur="2" oct="4" pname="g" stem.dir="up" />
+                           </layer>
                         </staff>
-                        <staff xml:id="measure-8-staff-3" n="3">
-                           <layer xml:id="measure-8-layer-3" n="1"/>
+                        <staff xml:id="mdiv-1-p1-staff-31" n="3">
+                           <layer xml:id="q1iyn8sb" n="1">
+                              <note xml:id="r1dgzpt1" dur="4" oct="4" pname="c" stem.dir="up" />
+                              <note xml:id="s1jzolde" dur="4" oct="3" pname="g" stem.dir="up" />
+                              <note xml:id="ttqa5ma" dur="4" oct="3" pname="g" stem.dir="up" />
+                              <note xml:id="um9cgun" dur="4" oct="3" pname="f" stem.dir="up" />
+                           </layer>
                         </staff>
-                        <staff xml:id="measure-8-staff-4" n="4">
-                           <layer xml:id="measure-8-layer-4" n="1"/>
+                        <staff xml:id="mdiv-1-p1-staff-32" n="4">
+                           <layer xml:id="us5t5ef" n="1">
+                              <note xml:id="v1noqkpc" dur="2" oct="3" pname="g" stem.dir="down" />
+                              <note xml:id="wzvslqx" dur="4" oct="3" pname="f" stem.dir="down" />
+                              <note xml:id="x1i8zoel" dur="4" oct="3" pname="g" stem.dir="down" />
+                           </layer>
                         </staff>
                      </measure>
                   </ending>
                   <measure xml:id="measure-9" n="9" facs="#zone-1-9">
-                     <staff xml:id="measure-9-staff-1" n="1">
-                        <layer xml:id="measure-9-layer-1" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-33" n="1">
+                        <layer xml:id="y109flcr" n="1">
+                           <note xml:id="z152ifff" dur="2" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="aim08ur" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="br6pgkt" dur="4" oct="4" pname="a" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-9-staff-2" n="2">
-                        <layer xml:id="measure-9-layer-2" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-34" n="2">
+                        <layer xml:id="bh6vgmu" n="2">
+                           <note xml:id="c1a5i562" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="d5yfvbh" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="e1b50g4o" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="f1mmt1w4" dur="4" oct="4" pname="a" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-9-staff-3" n="3">
-                        <layer xml:id="measure-9-layer-3" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-35" n="3">
+                        <layer xml:id="f1d5k9av" n="1">
+                           <note xml:id="g17la9p0" dur="4" oct="3" pname="e" stem.dir="up" />
+                           <note xml:id="h180qbty" dur="4" oct="3" pname="d" stem.dir="up" />
+                           <note xml:id="i7kddej" dur="2" oct="3" pname="g" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-9-staff-4" n="4">
-                        <layer xml:id="measure-9-layer-4" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-36" n="4">
+                        <layer xml:id="i1uqpog4" n="1">
+                           <note xml:id="j12ruykp" dur="4" oct="3" pname="f" stem.dir="down" />
+                           <note xml:id="kg6l4mw" dur="4" oct="3" pname="g" stem.dir="down" />
+                           <note xml:id="l1dg8ajq" dur="2" oct="3" pname="a" stem.dir="down" />
+                        </layer>
                      </staff>
                   </measure>
                   <measure xml:id="measure-10" n="10" facs="#zone-1-10" right="end">
-                     <staff xml:id="measure-10-staff-1" n="1">
-                        <layer xml:id="measure-10-layer-1" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-37" n="1">
+                        <layer xml:id="m5l7v6p" n="1">
+                           <note xml:id="nd5jorp" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="o1hg97la" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="psza3qb" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="q18id7fg" dur="4" oct="4" pname="f" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-10-staff-2" n="2">
-                        <layer xml:id="measure-10-layer-2" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-38" n="2">
+                        <layer xml:id="qxdc38t" n="2">
+                           <note xml:id="rqp4vvl" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
+                           <note xml:id="tvwwqwx" dur="4" oct="4" pname="a" stem.dir="up" />
+                           <note xml:id="u1sjpxcw" dur="4" oct="4" pname="f" stem.dir="up" />
+                           <note xml:id="v12qa966" dur="4" oct="4" pname="f" stem.dir="up" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-10-staff-3" n="3">
-                        <layer xml:id="measure-10-layer-3" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-39" n="3">
+                        <layer xml:id="t89xmx0" n="1">
+                           <note xml:id="u1cofmsg" dur="4" oct="3" pname="g" stem.dir="up" />
+                           <note xml:id="v1ni30ol" dur="4" oct="3" pname="b" stem.dir="down" accid.ges="f" />
+                           <note xml:id="x1qpu1uc" dur="4" oct="3" pname="a" stem.dir="down" />
+                           <note xml:id="y136svc8" dur="4" oct="4" pname="c" stem.dir="down" />
+                        </layer>
                      </staff>
-                     <staff xml:id="measure-10-staff-4" n="4">
-                        <layer xml:id="measure-10-layer-4" n="1"/>
+                     <staff xml:id="mdiv-1-p1-staff-40" n="4">
+                        <layer xml:id="w1llor1q" n="1">
+                           <note xml:id="xwtrbb1" dur="4" oct="3" pname="a" stem.dir="down" />
+                           <note xml:id="y1kxr2cw" dur="4" oct="3" pname="g" stem.dir="down" />
+                           <note xml:id="z1ov5dap" dur="4" oct="3" pname="a" stem.dir="down" />
+                           <note xml:id="ajj0cis" dur="4" oct="3" pname="g" stem.dir="down" />
+                        </layer>
                      </staff>
                   </measure>
                </section>
