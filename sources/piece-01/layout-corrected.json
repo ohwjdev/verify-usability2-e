@@ -5,6 +5,64 @@
 		"version": "2.0-2025-03-09"
 	},
 	"detected": "2026-12-23",
+	"instruments": [
+		{
+			"id": "i1",
+			"name": "Violine",
+			"abbr": "",
+			"grand": false,
+			"parts": [
+				{
+					"name": "I"
+				},
+				{
+					"name": "II"
+				}
+			],
+			"staves": [
+				{
+					"id": "i1-1",
+					"parts": [
+						0
+					]
+				},
+				{
+					"id": "i1-2",
+					"parts": [
+						1
+					]
+				}
+			]
+		},
+		{
+			"id": "i2",
+			"name": "Viola",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i2-1",
+					"parts": []
+				}
+			]
+		},
+		{
+			"id": "i3",
+			"name": "Violoncello",
+			"abbr": "",
+			"grand": false,
+			"parts": [],
+			"staves": [
+				{
+					"id": "i3-1",
+					"parts": []
+				}
+			]
+		}
+	],
+	"groups": [],
+	"instrumentsFixed": true,
 	"pages": [
 		{
 			"image": "../img/01.png",
@@ -75,73 +133,85 @@
 					"ulx": 311,
 					"uly": 172,
 					"lrx": 1807,
-					"lry": 232
+					"lry": 232,
+					"staff": "i1-1"
 				},
 				{
 					"ulx": 315,
 					"uly": 323,
 					"lrx": 1805,
-					"lry": 384
+					"lry": 384,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 323,
 					"uly": 474,
 					"lrx": 1810,
-					"lry": 534
+					"lry": 534,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 325,
 					"uly": 625,
 					"lrx": 1812,
-					"lry": 686
+					"lry": 686,
+					"staff": "i3-1"
 				},
 				{
 					"ulx": 190,
 					"uly": 807,
 					"lrx": 1786,
-					"lry": 868
+					"lry": 868,
+					"staff": "i1-1"
 				},
 				{
 					"ulx": 128,
 					"uly": 958,
 					"lrx": 1805,
-					"lry": 1020
+					"lry": 1020,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 129,
 					"uly": 1109,
 					"lrx": 1805,
-					"lry": 1170
+					"lry": 1170,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 202,
 					"uly": 1259,
 					"lrx": 1791,
-					"lry": 1321
+					"lry": 1321,
+					"staff": "i3-1"
 				},
 				{
 					"ulx": 129,
 					"uly": 1442,
 					"lrx": 968,
-					"lry": 1503
+					"lry": 1503,
+					"staff": "i1-1"
 				},
 				{
 					"ulx": 126,
 					"uly": 1593,
 					"lrx": 966,
-					"lry": 1654
+					"lry": 1654,
+					"staff": "i1-2"
 				},
 				{
 					"ulx": 127,
 					"uly": 1744,
 					"lrx": 968,
-					"lry": 1804
+					"lry": 1804,
+					"staff": "i2-1"
 				},
 				{
 					"ulx": 127,
 					"uly": 1895,
 					"lrx": 971,
-					"lry": 1956
+					"lry": 1956,
+					"staff": "i3-1"
 				}
 			],
 			"grandstaves": []
