@@ -4,7 +4,7 @@
    <meiHead xml:id="meiHead-1">
       <fileDesc xml:id="fileDesc-1">
          <titleStmt xml:id="titleStmt-1">
-            <title xml:id="title-1"></title>
+            <title xml:id="title-1"/>
             <respStmt xml:id="respStmt-2">
                <persName xml:id="persName-2" role="contributor" auth="GitHub" codedval="297915765">ohwjdev</persName>
             </respStmt>
@@ -30,6 +30,10 @@
             <application xml:id="app-musibot-mzk-staff-2" isodate="2026-12-24">
                <name xml:id="mdiv-1-p1-name-2">Musibot mzk-staff 2</name>
                <p xml:id="mdiv-1-p1-p-2">Staff transcription by the pipeline mzk-staff 2 with the model musvit-e2e 2026-11-12-130358-e219.</p>
+            </application>
+            <application xml:id="auokmzw1" startdate="2026-12-24T16:33:11" version="1.8.2" enddate="2026-12-24T16:33:30">
+               <name xml:id="ntr713j2">mei-friend</name>
+               <p xml:id="pvtm5fc1">First edit by mei-friend 1.8.2.</p>
             </application>
          </appInfo>
       </encodingDesc>
@@ -214,7 +218,7 @@
                            <note xml:id="j1gtxk1u" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
                            <note xml:id="l161kkh1" dur="4" oct="4" pname="a" stem.dir="up" />
                            <note xml:id="m1bsk9sl" dur="4" oct="4" pname="b" stem.dir="down" accid.ges="f" />
-                           <note xml:id="ollk2cd" dur="4" oct="4" pname="g" stem.dir="up" />
+                           <note xml:id="ollk2cd" dur="4" oct="4" pname="a" stem.dir="up"/>
                         </layer>
                      </staff>
                      <staff xml:id="mdiv-1-p1-staff-10" n="2">
